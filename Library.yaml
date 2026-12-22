@@ -3542,7 +3542,7 @@ references:
       given: Susan
   citation-key: Bisom-Rapp2003
   container-title: Comp. Lab. L. & Pol'y. J.
-  container-title-short: Comp Lab Pol J
+  container-title-short: Comp Lab L Pol J
   issued:
     - year: 2003
   language: en
@@ -3939,7 +3939,7 @@ references:
       given: Jürgen
   citation-key: Born1970
   container-title: 'Mosaic: A Journal for the Interdisciplinary Study of Literature'
-  container-title-short: Mosaic J. Interdiscip. Study Lit.
+  container-title-short: Mosaic A J. Interdiscip. Study Lit.
   ISSN: 0027-1276
   issue: '4'
   issued:
@@ -5533,7 +5533,7 @@ references:
       given: Eduardo RC
   citation-key: Capulong2009
   container-title: Clinical L. Rev.
-  container-title-short: Clin. Rev
+  container-title-short: Clin. L Rev
   issued:
     - year: 2009
   language: en
@@ -9025,7 +9025,7 @@ references:
       given: Melvyn
   citation-key: Dubofsky1991
   container-title: 'Pennsylvania History: A Journal of Mid-Atlantic Studies'
-  container-title-short: Pa. Hist. J. -Atl. Stud.
+  container-title-short: Pa. Hist. A J. -Atl. Stud.
   ISSN: 0031-4528
   issue: '4'
   issued:
@@ -14397,7 +14397,6 @@ references:
     - year: 2006
   language: en
   page: 521–542
-  publisher: \
   source: JSTOR
   title: 'The Knights of Labour and the Failure of the Arbitration Platform, 1886-1887: Ideology, Hegemony, and Contextually Generated Opportunities for Frame Success'
   title-short: The Knights of Labour and the Failure of the Arbitration Platform, 1886-1887
@@ -16860,7 +16859,7 @@ references:
   issued:
     - year: 1721
   page: '10'
-  title: Rex v Journeymen-Taylors of Cambridge
+  title: Rex v. Journeymen-Taylors of Cambridge
   type: legal_case
   volume: '8'
 
@@ -16966,6 +16965,16 @@ references:
   type: chapter
   URL: https://intr2dok.vifa-recht.de/receive/mir_mods_00015103
 
+- id: JustMoment_nd
+  accessed:
+    - year: 2026
+      month: 12
+      day: 7
+  citation-key: JustMoment_nd
+  title: Just a moment...
+  type: webpage
+  URL: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6149727
+
 - id: Kabas2026
   accessed:
     - year: 2026
@@ -16980,7 +16989,7 @@ references:
       month: 5
       day: 20
   language: en
-  title: Hating Ai Is Good, Actually
+  title: Hating AI Is Good, Actually
   type: webpage
   URL: https://www.thehandbasket.co/p/hating-ai-is-good-actually
 
@@ -17831,7 +17840,6 @@ references:
       given: Pauline T
   citation-key: Kim1997
   container-title: Cornell L. Rev.
-  container-title-short: Cornell Rev
   issued:
     - year: 1997
   language: en
@@ -19723,6 +19731,34 @@ references:
   URL: https://www.jstor.org/stable/829095
   volume: '27'
 
+- id: Liu2026
+  accessed:
+    - year: 2026
+      month: 11
+      day: 30
+  author:
+    - family: Liu
+      given: Grace
+    - family: Christian
+      given: Brian
+    - family: Dumbalska
+      given: Tsvetomira
+    - family: Bakker
+      given: Michiel A.
+    - family: Dubey
+      given: Rachit
+  citation-key: Liu2026
+  DOI: 10.48550/arXiv.2604.04721
+  issued:
+    - year: 2026
+      month: 10
+      day: 13
+  number: arXiv:2604.04721
+  source: arXiv.org
+  title: AI Assistance Reduces Persistence and Hurts Independent Performance
+  type: article
+  URL: http://arxiv.org/abs/2604.04721
+
 - id: LivingWageServiceWorker_nd
   accessed:
     - year: 2026
@@ -20428,6 +20464,19 @@ references:
   title: Consideration of Recommendations to Implement Changes to Address Key Findings of the Disparities in the Discipline System Study
   type: document
 
+- id: Maes_nd
+  accessed:
+    - year: 2026
+      month: 11
+      day: 30
+  author:
+    - family: Maes
+      given: Pattie
+  citation-key: Maes_nd
+  title: Scientists Say AI Can Plant False Memories—and It’s Slowly Decaying Your Mind
+  type: webpage
+  URL: https://www.media.mit.edu/articles/scientists-say-ai-can-plant-false-memories-and-it-s-slowly-decaying-your-mind/
+
 - id: Magner2024
   accessed:
     - year: 2025
@@ -21041,7 +21090,7 @@ references:
       day: 22
   citation-key: MassGeneralLaw-PartITitleXXIChap14924L
   container-title: General Law - Part I, Title XXI, Chap. 149
-  container-title-short: Gen. Law - Part Title XXI Chap 149
+  container-title-short: Gen. Law - Part I Title XXI Chap 149
   language: en
   section: 24L
   title: Massachusetts Noncompetition Agreement Act
@@ -22085,7 +22134,6 @@ references:
     - year: 1960
   language: en
   page: 98–120
-  publisher: \
   source: JSTOR
   title: 'German Jews of Prague: A Quest for Self-Realization'
   title-short: German Jews of Prague
@@ -22757,6 +22805,16 @@ references:
   title-short: Mitchell
   type: legal_case
   volume: '523'
+
+- id: MITImpactBench_nd
+  accessed:
+    - year: 2026
+      month: 11
+      day: 30
+  citation-key: MITImpactBench_nd
+  title: MIT | ImpactBench
+  type: webpage
+  URL: https://impactbench.media.mit.edu/
 
 - id: MKEmployeeSolutionsLLC_US2026
   authority: U.S.
@@ -25724,7 +25782,7 @@ references:
       given: Russell
   citation-key: Pearce1996-01-0001
   container-title: S. Tex. L. Rev.
-  container-title-short: Tex Rev
+  container-title-short: Tex L Rev
   issued:
     - literal: 1996-01-0001
   language: en
@@ -27009,6 +27067,16 @@ references:
   type: article-newspaper
   URL: https://www.proquest.com/docview/152422132/abstract/C7C6757E0ED14FACPQ/70
 
+- id: ProjectUpdatesAIImplantedFalse_nd
+  accessed:
+    - year: 2026
+      month: 11
+      day: 30
+  citation-key: ProjectUpdatesAIImplantedFalse_nd
+  title: Project Updates ‹ AI-Implanted False Memories
+  type: webpage
+  URL: https://www.media.mit.edu/projects/ai-false-memories/updates/
+
 - id: ProRedUnitGetsBid1950
   accessed:
     - year: 2026
@@ -27720,7 +27788,7 @@ references:
       given: Ken
   citation-key: Reich2005
   container-title: 'Industrial Relations: A Journal of Economy and Society'
-  container-title-short: Ind. Relat. J. Econ. Soc.
+  container-title-short: Ind. Relat. A J. Econ. Soc.
   DOI: 10.1111/j.0019-8676.2004.00375.x
   ISSN: 1468-232X
   issue: '1'
@@ -30013,7 +30081,7 @@ references:
       given: Paul M
   citation-key: Secunda2007
   container-title: Comp. Lab. L. & Pol'y J.
-  container-title-short: Comp Lab Pol J
+  container-title-short: Comp Lab L Pol J
   issued:
     - year: 2007
   language: en
@@ -30317,7 +30385,7 @@ references:
       given: Byron L.
   citation-key: Sherwin2001
   container-title: 'European Judaism: A Journal for the New Europe'
-  container-title-short: Eur. Jud. J. New Eur.
+  container-title-short: Eur. Jud. A J. New Eur.
   ISSN: 0014-3006
   issue: '1'
   issued:
@@ -33724,7 +33792,7 @@ references:
 - id: USConstitutionCommerceClause
   citation-key: USConstitutionCommerceClause
   container-title: U.S. Const. art. I, sec. 8, clause 3
-  container-title-short: US Const Art Sec 8 Clause 3
+  container-title-short: US Const Art I Sec 8 Clause 3
   language: en
   title: U.S. Constitution, Commerce Clause
   type: legislation
@@ -35143,7 +35211,7 @@ references:
       given: Robert S.
   citation-key: Wistrich1990
   container-title: 'European Judaism: A Journal for the New Europe'
-  container-title-short: Eur. Jud. J. New Eur.
+  container-title-short: Eur. Jud. A J. New Eur.
   ISSN: 0014-3006
   issue: '1'
   issued:
